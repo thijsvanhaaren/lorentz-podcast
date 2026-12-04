@@ -1,5 +1,5 @@
 """Genereert feed.xml uit episodes.json + episodes/*.mp3. Gebruik: python3 build_feed.py <BASE_URL>"""
-import json, os, sys, subprocess
+import json, os, sys, subprocess, hashlib
 from email.utils import format_datetime
 from datetime import datetime
 from xml.sax.saxutils import escape
@@ -10,6 +10,7 @@ items = []
 for e in sorted(eps, key=lambda e: e['date'], reverse=True):
     f = f"episodes/{e['id']}.mp3"
     size = os.path.getsize(f)
+    ver = hashlib.md5(open(f,'rb').read()).hexdigest()[:8]  # nieuwe URL bij nieuwe audio, zodat apps niet de oude cache gebruiken
     dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]).decode())
     d = format_datetime(datetime.fromisoformat(e['date']))
     acts, links = e.get('actions', []), e.get('links', [])
@@ -25,7 +26,7 @@ for e in sorted(eps, key=lambda e: e['date'], reverse=True):
     <content:encoded><![CDATA[{html}]]></content:encoded>
     <guid isPermaLink="false">lorentz-{e['id']}</guid>
     <pubDate>{d}</pubDate>
-    <enclosure url="{base}/{f}" length="{size}" type="audio/mpeg"/>
+    <enclosure url="{base}/{f}?v={ver}" length="{size}" type="audio/mpeg"/>
     <itunes:duration>{int(dur)}</itunes:duration>
   </item>""")
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
