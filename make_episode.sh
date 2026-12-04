@@ -3,7 +3,9 @@
 set -e
 ID=$1
 pip install --break-system-packages -q piper-tts >/dev/null 2>&1 || true
-VOICE=/tmp/voice/nl-rdh-medium.onnx
+# Eigen stem in voices/ (bv. nl_NL-pim-medium.onnx + .onnx.json) heeft voorrang; anders de Vlaamse rdh-stem
+VOICE=$(ls voices/*.onnx 2>/dev/null | head -1)
+[ -z "$VOICE" ] && VOICE=/tmp/voice/nl-rdh-medium.onnx
 if [ ! -f $VOICE ]; then
   mkdir -p /tmp/voice && curl -sL -o /tmp/voice/nl.tar.gz https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-nl-rdh-medium.tar.gz && tar xzf /tmp/voice/nl.tar.gz -C /tmp/voice
 fi
