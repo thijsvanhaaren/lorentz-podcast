@@ -12,3 +12,4 @@ fi
 python3 -m piper -m $VOICE -f /tmp/$ID.wav --sentence-silence 0.35 < scripts/$ID.txt
 ffmpeg -loglevel error -y -i /tmp/$ID.wav -ac 1 -b:a 64k episodes/$ID.mp3
 python3 build_feed.py https://thijsvanhaaren.github.io/lorentz-podcast
+python3 build_calendar.py

@@ -8,4 +8,5 @@
    - Geen namen van leerlingen of leerlingnummers. Niets verzinnen. Tegenstrijdigheden tussen mail en bijlage benoemen.
    - Afsluiten met "Einde van de nieuwsupdate."
 4. Voeg een entry toe aan episodes.json (id, title "Nieuwsupdate week NN-JJJJ", date = moment van publiceren, nu, in ISO met tijdzone Europe/Amsterdam, zodat de aflevering bovenaan in de podcast-app staat; de verzenddatum van de mail staat alleen in de luistertekst, summary één regel).
-5. `./make_episode.sh <id>` en daarna commit + push naar main.
+5. Voeg alle concrete data uit mail én bijlagen toe aan `dates.json` (agenda-feed, zie bestaande entries): id `JJJJ-MM-DD-kort-onderwerp`, `date`, optioneel `end` (laatste dag, meerdaags) of `start`/`stop` (HH:MM, Nederlandse tijd), `title` kort, `description` met wat je moet doen/meenemen en eventuele tegenstrijdigheden, optioneel `location`, `source` = afleverings-id. Bestaat een afspraak al (zelfde onderwerp), werk die bij in plaats van een dubbele toe te voegen; is een datum gewijzigd, pas hem aan en noem het in de description. Geen namen van leerlingen.
+6. `./make_episode.sh <id>` (bouwt ook agenda.ics) en daarna commit + push naar main.
