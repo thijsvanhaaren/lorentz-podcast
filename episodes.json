@@ -1,1 +1,56 @@
-[{"id": "2026-wk47", "title": "Nieuwsupdate week 47-2026", "date": "2026-11-19T18:00:00+01:00", "summary": "Serious Request-acties (bingo, loterij), schoolfotograaf, bijzondere data nov/dec."}, {"id": "2026-wk48", "title": "Nieuwsupdate week 48-2026", "date": "2026-11-26T15:55:36+01:00", "summary": "Grote Verloting Serious Request, roosterwijzigingen, sportoriëntatiedag examenklassen, meeloopdagen, kantine en bijzondere data."}, {"id": "2026-wk49", "title": "Nieuwsupdate week 49-2026", "date": "2026-12-04T21:36:45+01:00", "summary": "Serious Request-acties, nieuwjaarsgala 8 januari, klankbordgroepen, webinar prestatiedruk, voorstelling klas 3, boekcadeau-actie en bijzondere data."}]
+[
+ {
+  "id": "2026-wk47",
+  "title": "Nieuwsupdate week 47-2026",
+  "date": "2026-11-19T18:00:00+01:00",
+  "summary": "Serious Request-acties (bingo, loterij), schoolfotograaf, bijzondere data nov/dec."
+ },
+ {
+  "id": "2026-wk48",
+  "title": "Nieuwsupdate week 48-2026",
+  "date": "2026-11-26T15:55:36+01:00",
+  "summary": "Grote Verloting Serious Request, roosterwijzigingen, sportoriëntatiedag examenklassen, meeloopdagen, kantine en bijzondere data."
+ },
+ {
+  "id": "2026-wk49",
+  "title": "Nieuwsupdate week 49-2026",
+  "date": "2026-12-04T21:36:45+01:00",
+  "summary": "Serious Request-acties, nieuwjaarsgala 8 januari, klankbordgroepen, webinar prestatiedruk, voorstelling klas 3, boekcadeau-actie en bijzondere data.",
+  "actions": [
+   "Leerjaar 1–3: kind ophalen na het nieuwjaarsgala, vrijdag 8 januari om 0.00 uur bij zalencentrum Wieleman in Westervoort.",
+   "Galakaartjes alleen vooraf kopen (niet aan de deur); schoolpasje mee.",
+   "Aanmelden voor het gratis webinar prestatiedruk (di 2 februari, 19.30–21.00), ook als je niet live kunt.",
+   "Optioneel: boekcadeau-formuliertje in de box bij de ingang vóór de loting op vrijdag 11 december."
+  ],
+  "links": [
+   {
+    "label": "Aanmelden webinar Omgaan met prestatiedruk (Pro Persona)",
+    "url": "https://propersona.nl/preventie/prestatiedruk-ouderavond/"
+   },
+   {
+    "label": "Andere ouderwebinar Pro Persona: omgaan met tegenslagen",
+    "url": "https://propersona.nl/preventie/omgaan-met-tegenslagen-bij-kinderen-jongeren-ouderavond/"
+   },
+   {
+    "label": "Jongerenwebinar Pro Persona: weg met stress",
+    "url": "https://propersona.nl/preventie/jongerenwebinar-weg-met-stress/"
+   },
+   {
+    "label": "Voorstelling 'Later begint nu' (Signatuur Onbekend)",
+    "url": "https://www.signatuuronbekend.nl/schoolvoorstelling/profielkeuze-later-begint-nu/"
+   },
+   {
+    "label": "Jaarplanner Lorentz Lyceum",
+    "url": "https://lorentzlyceum.nl/Praktisch/Jaarplanner"
+   },
+   {
+    "label": "Eerdere nieuwsupdates",
+    "url": "https://lorentzlyceum.nl/Praktisch/Nieuwsbrief"
+   },
+   {
+    "label": "Mail de school: info@lorentzlyceum.nl",
+    "url": "mailto:info@lorentzlyceum.nl"
+   }
+  ]
+ }
+]

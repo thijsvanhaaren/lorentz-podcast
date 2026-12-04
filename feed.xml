@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>Lorentz Lyceum Nieuwsupdate</title>
   <link>https://thijsvanhaaren.github.io/lorentz-podcast/</link>
@@ -11,15 +11,32 @@
   <itunes:explicit>false</itunes:explicit>
   <item>
     <title>Nieuwsupdate week 49-2026</title>
-    <description>Serious Request-acties, nieuwjaarsgala 8 januari, klankbordgroepen, webinar prestatiedruk, voorstelling klas 3, boekcadeau-actie en bijzondere data.</description>
+    <description>Serious Request-acties, nieuwjaarsgala 8 januari, klankbordgroepen, webinar prestatiedruk, voorstelling klas 3, boekcadeau-actie en bijzondere data.
+
+Te doen:
+- Leerjaar 1–3: kind ophalen na het nieuwjaarsgala, vrijdag 8 januari om 0.00 uur bij zalencentrum Wieleman in Westervoort.
+- Galakaartjes alleen vooraf kopen (niet aan de deur); schoolpasje mee.
+- Aanmelden voor het gratis webinar prestatiedruk (di 2 februari, 19.30–21.00), ook als je niet live kunt.
+- Optioneel: boekcadeau-formuliertje in de box bij de ingang vóór de loting op vrijdag 11 december.
+
+Links:
+- Aanmelden webinar Omgaan met prestatiedruk (Pro Persona): https://propersona.nl/preventie/prestatiedruk-ouderavond/
+- Andere ouderwebinar Pro Persona: omgaan met tegenslagen: https://propersona.nl/preventie/omgaan-met-tegenslagen-bij-kinderen-jongeren-ouderavond/
+- Jongerenwebinar Pro Persona: weg met stress: https://propersona.nl/preventie/jongerenwebinar-weg-met-stress/
+- Voorstelling 'Later begint nu' (Signatuur Onbekend): https://www.signatuuronbekend.nl/schoolvoorstelling/profielkeuze-later-begint-nu/
+- Jaarplanner Lorentz Lyceum: https://lorentzlyceum.nl/Praktisch/Jaarplanner
+- Eerdere nieuwsupdates: https://lorentzlyceum.nl/Praktisch/Nieuwsbrief
+- Mail de school: info@lorentzlyceum.nl: mailto:info@lorentzlyceum.nl</description>
+    <content:encoded><![CDATA[<p>Serious Request-acties, nieuwjaarsgala 8 januari, klankbordgroepen, webinar prestatiedruk, voorstelling klas 3, boekcadeau-actie en bijzondere data.</p><p><b>Te doen</b></p><ul><li>Leerjaar 1–3: kind ophalen na het nieuwjaarsgala, vrijdag 8 januari om 0.00 uur bij zalencentrum Wieleman in Westervoort.</li><li>Galakaartjes alleen vooraf kopen (niet aan de deur); schoolpasje mee.</li><li>Aanmelden voor het gratis webinar prestatiedruk (di 2 februari, 19.30–21.00), ook als je niet live kunt.</li><li>Optioneel: boekcadeau-formuliertje in de box bij de ingang vóór de loting op vrijdag 11 december.</li></ul><p><b>Links</b></p><ul><li><a href="https://propersona.nl/preventie/prestatiedruk-ouderavond/">Aanmelden webinar Omgaan met prestatiedruk (Pro Persona)</a></li><li><a href="https://propersona.nl/preventie/omgaan-met-tegenslagen-bij-kinderen-jongeren-ouderavond/">Andere ouderwebinar Pro Persona: omgaan met tegenslagen</a></li><li><a href="https://propersona.nl/preventie/jongerenwebinar-weg-met-stress/">Jongerenwebinar Pro Persona: weg met stress</a></li><li><a href="https://www.signatuuronbekend.nl/schoolvoorstelling/profielkeuze-later-begint-nu/">Voorstelling &#x27;Later begint nu&#x27; (Signatuur Onbekend)</a></li><li><a href="https://lorentzlyceum.nl/Praktisch/Jaarplanner">Jaarplanner Lorentz Lyceum</a></li><li><a href="https://lorentzlyceum.nl/Praktisch/Nieuwsbrief">Eerdere nieuwsupdates</a></li><li><a href="mailto:info@lorentzlyceum.nl">Mail de school: info@lorentzlyceum.nl</a></li></ul>]]></content:encoded>
     <guid isPermaLink="false">lorentz-2026-wk49</guid>
     <pubDate>Fri, 04 Dec 2026 21:36:45 +0100</pubDate>
-    <enclosure url="https://thijsvanhaaren.github.io/lorentz-podcast/episodes/2026-wk49.mp3" length="2633604" type="audio/mpeg"/>
-    <itunes:duration>329</itunes:duration>
+    <enclosure url="https://thijsvanhaaren.github.io/lorentz-podcast/episodes/2026-wk49.mp3" length="2947074" type="audio/mpeg"/>
+    <itunes:duration>368</itunes:duration>
   </item>
   <item>
     <title>Nieuwsupdate week 48-2026</title>
     <description>Grote Verloting Serious Request, roosterwijzigingen, sportoriëntatiedag examenklassen, meeloopdagen, kantine en bijzondere data.</description>
+    <content:encoded><![CDATA[<p>Grote Verloting Serious Request, roosterwijzigingen, sportoriëntatiedag examenklassen, meeloopdagen, kantine en bijzondere data.</p>]]></content:encoded>
     <guid isPermaLink="false">lorentz-2026-wk48</guid>
     <pubDate>Thu, 26 Nov 2026 15:55:36 +0100</pubDate>
     <enclosure url="https://thijsvanhaaren.github.io/lorentz-podcast/episodes/2026-wk48.mp3" length="1572406" type="audio/mpeg"/>
@@ -28,6 +45,7 @@
   <item>
     <title>Nieuwsupdate week 47-2026</title>
     <description>Serious Request-acties (bingo, loterij), schoolfotograaf, bijzondere data nov/dec.</description>
+    <content:encoded><![CDATA[<p>Serious Request-acties (bingo, loterij), schoolfotograaf, bijzondere data nov/dec.</p>]]></content:encoded>
     <guid isPermaLink="false">lorentz-2026-wk47</guid>
     <pubDate>Thu, 19 Nov 2026 18:00:00 +0100</pubDate>
     <enclosure url="https://thijsvanhaaren.github.io/lorentz-podcast/episodes/2026-wk47.mp3" length="1734436" type="audio/mpeg"/>
