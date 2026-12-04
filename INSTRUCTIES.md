@@ -7,5 +7,5 @@
    - Alles uit mail én bijlagen meenemen; tabellen omzetten naar zinnen; getallen, data en tijden voluit schrijven (drieëntwintig november, half twee); e-mailadressen als "info at lorentzlyceum punt n l".
    - Geen namen van leerlingen of leerlingnummers. Niets verzinnen. Tegenstrijdigheden tussen mail en bijlage benoemen.
    - Afsluiten met "Einde van de nieuwsupdate."
-4. Voeg een entry toe aan episodes.json (id, title "Nieuwsupdate week NN-JJJJ", date = verzenddatum mail in ISO, summary één regel).
+4. Voeg een entry toe aan episodes.json (id, title "Nieuwsupdate week NN-JJJJ", date = moment van publiceren, nu, in ISO met tijdzone Europe/Amsterdam, zodat de aflevering bovenaan in de podcast-app staat; de verzenddatum van de mail staat alleen in de luistertekst, summary één regel).
 5. `./make_episode.sh <id>` en daarna commit + push naar main.
